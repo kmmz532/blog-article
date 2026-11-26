@@ -34,7 +34,7 @@ jobs:
           persist-credentials: false
       - uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: "0.141.0"
+          hugo-version: "0.169.0"
           extended: true
       # Hugo のキャッシュ（画像処理・fingerprint 済みアセット）を再利用する
       - uses: actions/cache@v4
